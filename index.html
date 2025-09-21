@@ -32,22 +32,6 @@
             padding-bottom: 10px;
             border-bottom: 2px solid;
         }
-        .gallery {
-            display: flex;
-            flex-wrap: wrap;
-            border-bottom: 2px solid;
-            border-radius: 5px;
-            background-color: rgb(240, 248, 255);
-         
-        }
-        .gallery img {
-            width: 18%;
-            height: auto;
-            cursor: pointer;
-            transition: transform 0.2s;
-            border-radius: 20px;
-            margin: 5px;
-        }
         .gallery img:hover {
             transform: scale(1.1);
         }
@@ -77,6 +61,30 @@
             color: white;
             cursor: pointer;
         }
+        .image{
+            display: grid;
+            grid-template-columns: repeat(6,1fr);
+            gap: 5px;
+        }
+        .image img{
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            padding: 5px;
+            cursor: pointer;
+            transition: transform 0.3s;
+            border-radius: 50px;
+        }
+        @media screen and (min-width:430px) and(max-width: 768px){
+            .image{
+                grid-template-columns: repeat(4,1fr);
+            }
+        }
+        @media screen and (max-width: 429px) {
+            .image{
+                grid-template-columns: repeat(3,1fr);
+            }
+        }
         
         
     </style>
@@ -85,9 +93,9 @@
     <h1>Bộ Sưu Tập</h1>
     <div class="gallery 2025">
         <h2>2025</h2>
-        <p style="width: 100%;">To be continue..</p>
         <div class="image">
-            
+            <img src="./image/2025/blazer.png" alt="img">
+            <img src="./image/2025/z7033715322339_d30392aba5fffc4fc7a69ab974508b93.jpg" alt="img">
         </div>    
     </div>
     <div class="gallery 2024">
